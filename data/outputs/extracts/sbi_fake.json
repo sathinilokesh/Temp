@@ -1,0 +1,59 @@
+{
+  "apk_path": "data\\input_apks\\sbi_fake.apk",
+  "sha256": "7331d026ca436575004ee52eefe2ab1f2f67702976b1d8e834f1fe554330c086",
+  "package": "com.nwpnit.znqxc",
+  "label": "Ѕbі Crеԁіt Cаrԁ",
+  "permissions": [
+    "android.permission.ACCESS_NETWORK_STATE",
+    "android.permission.FOREGROUND_SERVICE",
+    "android.permission.INTERNET",
+    "android.permission.POST_NOTIFICATIONS",
+    "android.permission.QUERY_ALL_PACKAGES",
+    "android.permission.RECEIVE_BOOT_COMPLETED",
+    "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS",
+    "android.permission.REQUEST_INSTALL_PACKAGES",
+    "android.permission.WAKE_LOCK",
+    "com.google.android.c2dm.permission.RECEIVE"
+  ],
+  "activities": [
+    "com.google.android.gms.common.api.GoogleApiActivity",
+    "com.nwpnit.znqxc.eidBPxOpMzQMkYH",
+    "com.nwpnit.znqxc.MainActivity"
+  ],
+  "services": [
+    "com.google.firebase.components.ComponentDiscoveryService",
+    "com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService",
+    "com.nwpnit.znqxc.eaNKg",
+    "com.google.firebase.messaging.FirebaseMessagingService",
+    "com.google.android.datatransport.runtime.backends.TransportBackendDiscovery",
+    "com.nwpnit.znqxc.ezVQHFksSrsIUvlVM"
+  ],
+  "receivers": [
+    "com.nwpnit.znqxc.eiJvylqs",
+    "com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver",
+    "com.nwpnit.znqxc.etmDXGjMPbHow",
+    "com.google.firebase.iid.FirebaseInstanceIdReceiver"
+  ],
+  "providers": [
+    "com.google.firebase.provider.FirebaseInitProvider"
+  ],
+  "exported": {
+    "exported_activities": 1,
+    "exported_services": 2,
+    "exported_receivers": 2
+  },
+  "min_sdk": "24",
+  "target_sdk": "28",
+  "icon_phash": "d0e62e992e643bc6",
+  "cert_sha256": null,
+  "issuer_cn": null,
+  "urls": [],
+  "domain_stats": {
+    "unique_domains": [],
+    "unique_domain_count": 0,
+    "total_urls": 0
+  },
+  "virustotal": {
+    "enabled": false
+  }
+}

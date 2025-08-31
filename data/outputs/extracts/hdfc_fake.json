@@ -1,0 +1,39 @@
+{
+  "apk_path": "data\\input_apks\\hdfc_fake.apk",
+  "sha256": "c70dd36886e35a11f628fc9a6e8e162c0ef422f436036a5f21c8e7f4e9f215d4",
+  "package": "com.tus.efdfbbp",
+  "label": "mуCаrԁ",
+  "permissions": [
+    "android.permission.INTERNET",
+    "android.permission.QUERY_ALL_PACKAGES",
+    "android.permission.REQUEST_INSTALL_PACKAGES"
+  ],
+  "activities": [
+    "com.tus.efdfbbp.MainActivity",
+    "com.tus.efdfbbp.InstallingActivity"
+  ],
+  "services": [],
+  "receivers": [
+    "com.tus.efdfbbp.InstallReceiver"
+  ],
+  "providers": [],
+  "exported": {
+    "exported_activities": 1,
+    "exported_services": 0,
+    "exported_receivers": 0
+  },
+  "min_sdk": "24",
+  "target_sdk": "34",
+  "icon_phash": "d4d50bd52b072c2f",
+  "cert_sha256": "8781665d490e72d335f570794d906c7c4d25c76d744ef004fcbf8a297aacac06",
+  "issuer_cn": "smgR\nSigner #1 certificate SHA-256 digest: 8781665d490e72d335f570794d906c7c4d25c76d744ef004fcbf8a297aacac06\nSigner #1 certificate SHA-1 digest: 06c1e3f58b0cf6457243ebdf05d0ca7e23bd674b\nSigner #1 certificate MD5 digest: 638490b7bb163380b3d2fc47af5d0e9f",
+  "urls": [],
+  "domain_stats": {
+    "unique_domains": [],
+    "unique_domain_count": 0,
+    "total_urls": 0
+  },
+  "virustotal": {
+    "enabled": false
+  }
+}

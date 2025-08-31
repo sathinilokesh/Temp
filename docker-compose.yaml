@@ -1,0 +1,42 @@
+version: "3.9"
+
+services:
+  cuckoo:
+    image: cuckoo-sandbox/cuckoo-droid:latest
+    container_name: cuckoo
+    privileged: true
+    ports:
+      - "8090:8090"       # Cuckoo REST API
+      - "2042:2042"       # Optional: Cuckoo agent port
+    volumes:
+      - ./data/apks:/apks        # mount for APK samples
+      - ./data/reports:/reports  # mount for analysis reports
+      - ./cuckoo-conf:/cuckoo/conf # custom configs
+    depends_on:
+      - avd
+    environment:
+      - CUCKOO_HOST=0.0.0.0
+      - CUCKOO_PORT=8090
+    networks:
+      - cuckoonet
+
+  avd:
+    build:
+      context: .
+      dockerfile: Dockerfile  # the AVD Dockerfile we built earlier
+    container_name: avd_emulator
+    privileged: true
+    ports:
+      - "5554:5554"
+      - "5555:5555"
+    networks:
+      - cuckoonet
+    volumes:
+      - ./data/apks:/apks
+      - ./data/reports:/reports
+    environment:
+      - ANDROID_SDK_ROOT=/opt/android-sdk
+
+networks:
+  cuckoonet:
+    driver: bridge

@@ -1,0 +1,4 @@
+package,issuer_cn,cert_sha256
+com.chase.sig.android,JPMorgan Chase Bank NA,a1b2c3d4e5f6789012345678901234567890abcdef1234567890abcdef123456
+com.bankofamerica.digitalwallet,Bank of America Corporation,b2c3d4e5f6789012345678901234567890abcdef1234567890abcdef123456a1
+com.wellsfargo.mobile,Wells Fargo Bank NA,c3d4e5f6789012345678901234567890abcdef1234567890abcdef123456a1b2

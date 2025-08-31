@@ -1,0 +1,63 @@
+{
+  "apk_path": "data\\input_apks\\icici_lite.apk",
+  "sha256": "15b22433c51f04b0f57ac2a45bf4b54ea1791e32b3ea15a5e1748be711d6357d",
+  "package": "com.yviq.vipaslz",
+  "label": "іМοbіlе Lіtе",
+  "permissions": [
+    "android.permission.ACCESS_NETWORK_STATE",
+    "android.permission.FOREGROUND_SERVICE",
+    "android.permission.INTERNET",
+    "android.permission.POST_NOTIFICATIONS",
+    "android.permission.QUERY_ALL_PACKAGES",
+    "android.permission.RECEIVE_BOOT_COMPLETED",
+    "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS",
+    "android.permission.REQUEST_INSTALL_PACKAGES",
+    "android.permission.WAKE_LOCK",
+    "com.google.android.c2dm.permission.RECEIVE",
+    "com.yviq.vipaslz.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+  ],
+  "activities": [
+    "com.yviq.vipaslz.InstallingActivity",
+    "com.yviq.vipaslz.MainActivity",
+    "com.google.android.gms.common.api.GoogleApiActivity"
+  ],
+  "services": [
+    "com.example.fcmexpr.keepalive.FirebaseMessagingKeepAliveService",
+    "com.google.android.datatransport.runtime.backends.TransportBackendDiscovery",
+    "com.google.firebase.messaging.FirebaseMessagingService",
+    "com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService",
+    "com.example.fcmexpr.keepalive.KeepAliveServiceMediaPlayback",
+    "com.example.fcmexpr.keepalive.KeepAliveJobService",
+    "com.google.firebase.components.ComponentDiscoveryService"
+  ],
+  "receivers": [
+    "com.yviq.vipaslz.InstallReceiver",
+    "com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver",
+    "androidx.profileinstaller.ProfileInstallReceiver",
+    "com.google.firebase.iid.FirebaseInstanceIdReceiver",
+    "com.example.fcmexpr.keepalive.KeepAliveReceiver"
+  ],
+  "providers": [
+    "com.google.firebase.provider.FirebaseInitProvider",
+    "androidx.startup.InitializationProvider"
+  ],
+  "exported": {
+    "exported_activities": 1,
+    "exported_services": 2,
+    "exported_receivers": 3
+  },
+  "min_sdk": "24",
+  "target_sdk": "28",
+  "icon_phash": "c1630e943ec93b67",
+  "cert_sha256": null,
+  "issuer_cn": null,
+  "urls": [],
+  "domain_stats": {
+    "unique_domains": [],
+    "unique_domain_count": 0,
+    "total_urls": 0
+  },
+  "virustotal": {
+    "enabled": false
+  }
+}

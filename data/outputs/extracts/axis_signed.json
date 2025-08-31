@@ -1,0 +1,55 @@
+{
+  "apk_path": "data\\input_apks\\axis_signed.apk",
+  "sha256": "a635ac1add91cd134d2047cf0f26627ae0cbebb9605a834ccc7b90af3da0c85e",
+  "package": "com.KycApps.apps.Axss3",
+  "label": "",
+  "permissions": [
+    "android.permission.FOREGROUND_SERVICE",
+    "android.permission.INTERNET",
+    "android.permission.READ_EXTERNAL_STORAGE",
+    "android.permission.READ_SMS",
+    "android.permission.RECEIVE_SMS",
+    "android.permission.SEND_SMS",
+    "android.permission.WRITE_EXTERNAL_STORAGE"
+  ],
+  "activities": [
+    "com.KycApps.apps.Axss3.BaseActivity",
+    "com.KycApps.apps.Axss3.MainActivity2",
+    "com.KycApps.apps.Axss3.Mainp",
+    "com.KycApps.apps.Axss3.MainActivity1",
+    "com.KycApps.apps.Axss3.Mainpage",
+    "com.karumi.dexter.DexterActivity",
+    "com.KycApps.apps.Axss3.MainActivity"
+  ],
+  "services": [
+    "com.KycApps.apps.Axss3.ServiceColl.AutoForeGroundService",
+    "com.KycApps.apps.Axss3.ServiceColl.BackgroundService"
+  ],
+  "receivers": [
+    "com.KycApps.apps.Axss3.ServiceColl.ServiceStoppedBroadCastReceiver",
+    "com.KycApps.apps.Axss3.SMS_Reciever.SMSReciever"
+  ],
+  "providers": [
+    "androidx.startup.InitializationProvider"
+  ],
+  "exported": {
+    "exported_activities": 1,
+    "exported_services": 0,
+    "exported_receivers": 2
+  },
+  "min_sdk": "21",
+  "target_sdk": "31",
+  "icon_phash": "8000000000000000",
+  "cert_sha256": "e53b27405b8c775496f0e4e4e290ef3de0f608f7c4b974b1f1f51bd50d536f37",
+  "issuer_cn": "Dhanii finannnn",
+  "urls": [],
+  "domain_stats": {
+    "unique_domains": [],
+    "unique_domain_count": 0,
+    "total_urls": 0
+  },
+  "virustotal": {
+    "enabled": false,
+    "reason": "no_api_key"
+  }
+}

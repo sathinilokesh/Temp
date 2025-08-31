@@ -1,0 +1,19 @@
+thresholds:
+  malicious_score: 0.70   # >= -> malicious
+  review_low: 0.40        # <0.70 and >=0.40 -> review; else benign
+  vt_malicious_detections: 3   # NEW: how many VT "malicious" engines trigger override
+
+features:
+  top_n_strings: 300
+  max_url_count: 100
+  use_shap: false
+
+report:
+  include_strings: false
+  include_urls: true
+
+# Optional VirusTotal enrichment/override
+virustotal:
+  enabled: true                 # set true to enable hash lookups
+  api_key: env:VT_API_KEY        # if starts with 'env:', read from environment
+  malicious_engines_threshold: 3 # if >= engines say "malicious" (override)

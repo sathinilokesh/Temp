@@ -1,0 +1,41 @@
+# Base: Ubuntu with dependencies
+FROM ubuntu:20.04
+
+ENV DEBIAN_FRONTEND=noninteractive
+
+# Install dependencies
+RUN apt-get update && apt-get install -y \
+    openjdk-11-jdk wget unzip curl git python3 python3-pip \
+    libgl1-mesa-dev libx11-dev libpulse0 libnss3 libxcursor1 \
+    libxcomposite1 libxdamage1 libxi6 libxtst6 libxrandr2 \
+    qemu-kvm libvirt-daemon-system libvirt-clients bridge-utils virt-manager \
+    && rm -rf /var/lib/apt/lists/*
+
+# Install Android SDK
+ENV ANDROID_SDK_ROOT=/opt/android-sdk
+RUN mkdir -p ${ANDROID_SDK_ROOT} /root/.android && \
+    wget https://dl.google.com/android/repository/commandlinetools-linux-9123335_latest.zip -O cmdtools.zip && \
+    unzip cmdtools.zip -d ${ANDROID_SDK_ROOT}/cmdline-tools && \
+    rm cmdtools.zip
+
+ENV PATH="${ANDROID_SDK_ROOT}/cmdline-tools/bin:${ANDROID_SDK_ROOT}/cmdline-tools/cmdline-tools/bin:${ANDROID_SDK_ROOT}/platform-tools:${ANDROID_SDK_ROOT}/emulator:${PATH}"
+
+# Accept licenses
+RUN yes | sdkmanager --licenses
+
+# Install platform, system image, build-tools, emulator
+RUN sdkmanager --install \
+    "platform-tools" \
+    "platforms;android-28" \
+    "system-images;android-28;google_apis;x86_64" \
+    "build-tools;28.0.3" \
+    "emulator"
+
+# Create emulator
+RUN echo "no" | avdmanager create avd -n banking_avd -k "system-images;android-28;google_apis;x86_64"
+
+# Expose adb & emulator ports
+EXPOSE 5554 5555
+
+# Start script: launch emulator on container run
+CMD ["emulator", "-avd", "banking_avd", "-no-snapshot", "-no-audio", "-no-window", "-gpu", "swiftshader_indirect", "-netdelay", "none", "-netspeed", "full"]

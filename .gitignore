@@ -1,0 +1,7 @@
+*.venv
+*.pyc
+__pycache__/
+data/input_apks/
+scripts/
+tools/
+.env/

@@ -1,0 +1,7 @@
+com.chase.sig.android
+com.bankofamerica.digitalwallet  
+com.wellsfargo.mobile
+com.usaa.mobile.android.usaa
+com.citi.citimobile
+com.ally.MobileBanking
+com.snapwork.hdfc
